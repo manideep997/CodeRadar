@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coderadar"
+version = "0.1.0"
+description = "CPU-friendly research platform for neural code retrieval"
+requires-python = ">=3.10,<3.14"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<2", "fastapi>=0.110,<1", "uvicorn>=0.27,<1"]
+
+[project.scripts]
+coderadar = "coderadar.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["coderadar*"]
