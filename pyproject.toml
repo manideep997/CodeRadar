@@ -14,3 +14,9 @@ coderadar = "coderadar.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["coderadar*"]
+
+[tool.setuptools.package-data]
+coderadar = ["static/*"]
+
+[project.optional-dependencies]
+test = ["httpx>=0.27,<1"]
