@@ -1,0 +1,12 @@
+{
+  "dataset": "Python standard library source/docstrings",
+  "seed": 42,
+  "counts": {
+    "train": 2717,
+    "validation": 437,
+    "test": 251
+  },
+  "total": 3405,
+  "sha256": "2219c41a3235dec21925f9f5bd11fc4e723fd1b650aeffae81dab9c6dd5bf7d6",
+  "license_note": "Python Software Foundation license for standard library; inspect other source licenses before redistribution."
+}
